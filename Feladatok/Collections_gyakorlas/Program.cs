@@ -1,4 +1,6 @@
-﻿namespace Collections_gyakorlas
+﻿using System;
+
+namespace Collections_gyakorlas
 {
     internal class Program
     {
@@ -181,35 +183,92 @@
 
             #region Harmadik feladat - beépített metódusok
 
-            /*
-             * Hozz létre egy új gyümölcsöt
-             * Nézd meg, hogy benne van-e a gyümölcs listában - még nem szabad benne lennie
-             * Helyezd be a listában az utolsó előtti helyre
-             * Írd ki, mi van a 4-es indexű helyen a listában
-             */
+                /*
 
-            Gyumolcs avokado = new Gyumolcs("avokádó", 1,0, "zöld", 150);
+                * Hozz létre egy új gyümölcsöt
 
-            /*
-             * Hozz létre egy új gyümölcsöt
-             * Nézd meg, hogy benne van-e a gyümölcs listában - még nem szabad benne lennie
-             * Helyezd be a listában az utolsó helyre
-             * Írd ki, mi van a 0 indexű helyen a listában
-             */
+                * Nézd meg, hogy benne van-e a gyümölcs listában - még nem szabad benne lennie
 
-            Gyumolcs ananasz = new Gyumolcs("ananász", 2,1, "sárga", 190);
+                * Helyezd be a listában az utolsó előtti helyre
 
-            /*
-             * Hozz létre 2 új gyümölcsöt, hozz létre egy új listát és helyezd bele a 2  gyümölcsöt.
-             * Nézd meg mindkét listában, hogy benne van-e az 'alma' - az újban benne kell lennie, a régiben nem
-             * Helyezd az új listát a régi végére
-             * Írd ki, mi van a az utolsó és utolsó előtti indexű helyen a régi listában
-             * 
-             * Helyezd az új listát a régi listába megint, de most úgy, hogy a 2-es indexről kezdődve illeszd be
-             */
+                * Írd ki, mi van a 4-es indexű helyen a listában (neve)
 
-            Gyumolcs kokusz = new Gyumolcs("kókusz", 0.9, "barna", 210);
-            Gyumolcs kivi = new Gyumolcs("kivi", 0.4, "barna", 140);
+                */
+
+                Gyumolcs kiwi = new Gyumolcs("kiwi", 0.3, "zöld", 56);
+
+                bool kiwiBenneVane = gyumolcsok.Contains(kiwi);
+
+                Console.WriteLine($"Benne van-e a kiwi: {kiwiBenneVane}");
+
+
+                gyumolcsok.Insert(gyumolcsok.Count - 2, kiwi);
+
+                Console.WriteLine($"Negyedik index gyümölcs neve: {gyumolcsok[4].Nev}");
+
+
+                /*
+
+                * Hozz létre egy új gyümölcsöt
+                * Nézd meg, hogy benne van-e a gyümölcs listában - még nem szabad benne lennie
+                * Helyezd be a listában az utolsó helyre
+                * Írd ki, mi van a 0 indexű helyen a listában
+                * 
+                */
+
+
+
+                /* 
+
+                * Helyezd be az utolsó helyre a banánt (hogy 2 banán legyena listában)
+                * Írd ki, hogy mi a banán indexe
+
+                */
+
+                //IndexOf
+
+
+
+
+                /* 
+
+                * Írd ki a listában lévő gyümölcsök nevét
+                * Töröld ki a banánt a listából
+                * Írd ki a listában lévő gyümölcsök nevét
+
+                */
+
+                //Remove
+
+
+
+
+                /* 
+
+                * Add hozzá a banánt a listához
+                * Írd ki a listában lévő gyümölcsök nevét
+                * Töröld ki az utolsó indexen lévő gyümölcsöt a listából
+                * Írd ki a listában lévő gyümölcsök nevét
+
+                */
+
+                //RemoveAt
+
+
+
+
+
+                /*
+
+                * Hozz létre 2 új gyümölcsöt, hozz létre egy új listát és helyezd bele a 2  gyümölcsöt.
+                * Nézd meg mindkét listában, hogy benne van-e az 'alma' - az újban benne kell lennie, a régiben nem
+                * Helyezd az új listát a régi végére
+                * Írd ki, mi van a az utolsó és utolsó előtti indexű helyen a régi listában
+                * 
+                * Helyezd az új listát a régi listába megint, de most úgy, hogy a 2-es indexről kezdődve illeszd be
+
+
+                */
 
             #endregion
 
