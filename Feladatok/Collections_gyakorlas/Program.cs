@@ -19,6 +19,7 @@
                 Írd ki minden gyümölcs nevét a gyumolcsok listából
                 Keresd meg a legnehezebb gyümölcsöt és írd ki a nevét és súlyát
              */
+
             Console.WriteLine("\nElső feladat");
 
             foreach(Gyumolcs gyumolcs in gyumolcsok)
@@ -50,16 +51,70 @@
                 Keresd meg a legolcsóbb gyumolcsot és írd ki a nevét és az árát
              */
 
+            Console.WriteLine("\nMásodik feladat");
+
+            foreach (Gyumolcs gyumolcs in gyumolcsok)
+            {
+                Console.WriteLine($"Gyümölcs neve: {gyumolcs.Nev} - Ára: {gyumolcs.Ar} Ft");
+            }
+
+            Gyumolcs legolcsobbGyumolcs = gyumolcsok[0];
+            foreach (Gyumolcs gy in gyumolcsok)
+            {
+                if (gy.Ar > legolcsobbGyumolcs.Ar)
+                {
+                    legolcsobbGyumolcs = gy;
+                }
+            }
+            Console.WriteLine($"Legdrágább gyümölcs: {legolcsobbGyumolcs.Nev}, {legolcsobbGyumolcs.Ar}");
+
+
             /*
                 Írd ki minden gyümölcs nevét és árát a gyumolcsok listából
                 Keresd meg a legdrágább gyumolcsot és írd ki a nevét és az árát
                 Ha több gyümölcs is van, ami legdrágább, akkor írd ki mindegyik nevét + árát
              */
 
+            Console.WriteLine("\nHarmadik feladat");
+
+            foreach (Gyumolcs gyumolcs in gyumolcsok)
+            {
+                Console.WriteLine($"Gyümölcs neve: {gyumolcs.Nev} - Ára: {gyumolcs.Ar} Ft");
+            }
+
+            Gyumolcs legdragabbGyumolcs = gyumolcsok[0];
+            foreach (Gyumolcs gy in gyumolcsok)
+            {
+                if (gy.Ar > legdragabbGyumolcs.Ar)
+                {
+                    legdragabbGyumolcs = gy;
+                }
+            }
+            Console.WriteLine($"Legdrágább gyümölcs: {legdragabbGyumolcs.Nev}, {legdragabbGyumolcs.Ar}");
+
+
             /*
                 Írd ki minden gyümölcs nevét és súlyát a gyumolcsok listából
                 Keresd meg a KÉT legkönyebb gyümölcsöt és írd ki a nveüket és súlyukat
              */
+
+            Console.WriteLine("\nNegyedik feladat");
+
+            foreach (Gyumolcs gyumolcs in gyumolcsok)
+            {
+                Console.WriteLine($"Gyülcs neve: {gyumolcs.Nev} - Súlya: {gyumolcs.Suly}");
+            }
+
+            Gyumolcs legkonnyebbGyumolcs = gyumolcsok[0];
+            foreach (Gyumolcs gy in gyumolcsok)
+            {
+                if(gy.Suly < legkonnyebbGyumolcs.Suly)
+                {
+                    legkonnyebbGyumolcs = gy;
+                }
+            }
+            Console.WriteLine($"Legkönnyebb gyümölcs: {legkonnyebbGyumolcs.Nev}, {legkonnyebbGyumolcs.Suly}");
+
 
 
             #endregion
@@ -69,6 +124,8 @@
             /*
              * Írd ki a gyümölcsök átlag súlyát
              */
+
+
 
             /*
              * Írd ki a gyümölcsök átlag árát
@@ -93,12 +150,16 @@
              * Írd ki, mi van a 4-es indexű helyen a listában
              */
 
+            Gyumolcs avokado = new Gyumolcs("avokádó", 1,0, "zöld", 150);
+
             /*
              * Hozz létre egy új gyümölcsöt
              * Nézd meg, hogy benne van-e a gyümölcs listában - még nem szabad benne lennie
              * Helyezd be a listában az utolsó helyre
              * Írd ki, mi van a 0 indexű helyen a listában
              */
+
+            Gyumolcs ananasz = new Gyumolcs("ananász", 2,1, "sárga", 190);
 
             /*
              * Hozz létre 2 új gyümölcsöt, hozz létre egy új listát és helyezd bele a 2  gyümölcsöt.
@@ -108,6 +169,9 @@
              * 
              * Helyezd az új listát a régi listába megint, de most úgy, hogy a 2-es indexről kezdődve illeszd be
              */
+
+            Gyumolcs kokusz = new Gyumolcs("kókusz", 0.9, "barna", 210);
+            Gyumolcs kivi = new Gyumolcs("kivi", 0.4, "barna", 140);
 
             #endregion
 
