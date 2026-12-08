@@ -20,7 +20,7 @@
                 Keresd meg a legnehezebb gyümölcsöt és írd ki a nevét és súlyát
              */
 
-            Console.WriteLine("\nElső feladat");
+            Console.WriteLine("\n-- Első feladat --");
 
             foreach(Gyumolcs gyumolcs in gyumolcsok)
             {
@@ -51,7 +51,7 @@
                 Keresd meg a legolcsóbb gyumolcsot és írd ki a nevét és az árát
              */
 
-            Console.WriteLine("\nMásodik feladat");
+            Console.WriteLine("\n-- Második feladat --");
 
             foreach (Gyumolcs gyumolcs in gyumolcsok)
             {
@@ -75,7 +75,7 @@
                 Ha több gyümölcs is van, ami legdrágább, akkor írd ki mindegyik nevét + árát
              */
 
-            Console.WriteLine("\nHarmadik feladat");
+            Console.WriteLine("\n-- Harmadik feladat --");
 
             foreach (Gyumolcs gyumolcs in gyumolcsok)
             {
@@ -98,7 +98,7 @@
                 Keresd meg a KÉT legkönyebb gyümölcsöt és írd ki a nveüket és súlyukat
              */
 
-            Console.WriteLine("\nNegyedik feladat");
+            Console.WriteLine("\n-- Negyedik feladat --");
 
             foreach (Gyumolcs gyumolcs in gyumolcsok)
             {
@@ -124,16 +124,54 @@
             /*
              * Írd ki a gyümölcsök átlag súlyát
              */
+            
+            Console.WriteLine("\n-- Gyümölcsök átlagos súlya --");
 
+            int gyumolcsokSzama = gyumolcsok.Count;
+            double osszSuly = 0;
 
+            foreach(Gyumolcs gy in gyumolcsok)
+            {
+                osszSuly += gy.Suly;    
+            }
+            double atlagSuly = osszSuly / gyumolcsokSzama;
+            Console.WriteLine($"Gyümölcsök átlag súlya: {atlagSuly}");
+            Console.WriteLine($"Gyümölcsök átlag súlya (kerekítve): {Math.Round(atlagSuly, 2)}");
 
             /*
              * Írd ki a gyümölcsök átlag árát
              */
 
+            Console.WriteLine("\n-- Gyümölcsök átlagos ára --");
+
+            int gyumolcsokSzama2 = gyumolcsok.Count;
+            double osszAr = 0;
+
+            foreach (Gyumolcs gy in gyumolcsok)
+            {
+                osszAr += gy.Ar;
+            }
+            double atlagAr = osszAr / gyumolcsokSzama2;
+            Console.WriteLine($"Gyümölcsök átlag ára: {atlagAr}");
+            Console.WriteLine($"Gyümölcsök átlag ára (kerekítve): {Math.Round(atlagAr, 2)}");
+
             /*
              * Írd ki a piros gyümölcsök átlag árát
              */
+
+            Console.WriteLine("\n-- PIROS gyümölcsök átlagos ára --");
+
+            int gyumolcsokSzama3 = gyumolcsok.Count;
+            int PirosGyumolcsokSzama = 0;
+
+            if (gyumolcsok[0].Szin == "piros")
+            {
+                PirosGyumolcsokSzama++;
+            }
+
+            double atlagPirosGyumolcsok = PirosGyumolcsokSzama / gyumolcsokSzama3;
+            Console.WriteLine($"PIROS Gyümölcsök átlag db száma: {atlagPirosGyumolcsok}");
+            Console.WriteLine($"PIROS Gyümölcsök átlag db száma (kerekítve): {Math.Round(atlagPirosGyumolcsok, 2)}");
 
             /*
              * Írd ki azon gyümölcsök átlag súlyát, amik 1.0 súly alatt vannak
